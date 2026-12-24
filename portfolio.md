@@ -2,7 +2,7 @@
 
 **Machine Learning Research Scientist** · Edge AI, Computer Vision & Embedded Systems
 
-A resume summarizes titles and timelines. This page covers the technical depth behind them: the systems problems worth solving, how research translates to constrained hardware, and the thread connecting low-level embedded engineering to modern vision-language modeling.
+This page covers the technical depth behind my work: the systems problems worth solving, how research translates to constrained hardware, and the thread connecting low-level embedded engineering to modern vision-language modeling.
 
 ---
 
