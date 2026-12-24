@@ -16,3 +16,31 @@ Internal log of self-directed learning, personal projects, certifications, and g
   - Reached 79+ accuracy on the COCO test dataset following QAT (exact evaluation metric definition not specified; `(not verified)`).
 - **References:** None logged yet.
 - **Portfolio note:** Candidate for an independent Edge AI / quantization case study on `portfolio.md` once ready (consider adding repo link, quantization precision, and exact accuracy metric).
+
+## Automated Research Tracking Workflow (ChatGPT Scheduled Task)
+
+- **Type:** `personal`
+- **Logged:** 2026-12
+- **Area:** AI Workflows | Automation | Research Tracking
+- **Status:** `draft`
+- **Summary:** Created a scheduled automation using ChatGPT to track frontier lab and research developments and keep a Trello board updated.
+- **Outcomes:**
+  - Automated multi-step workflow: frontier lab/research topic identification → recent updates and advancements discovery → read existing Trello board list → append new updates.
+- **References:** None logged yet.
+- **Portfolio note:** Candidate for an independent AI automation / tooling workflow note if curated for `portfolio.md` later.
+
+## Tech & AI Research Hub (Open Knowledge Library)
+
+- **Type:** `personal`
+- **Logged:** 2026-12
+- **Area:** Research | Knowledge Engineering | AI Tooling
+- **Status:** `draft`
+- **Summary:** Built and maintained a structured, topic-based Markdown research library (`nishanth-rd/research`) designed for direct GitHub code navigation, capturing 5-year macro trends and concise single-column tile summaries with keyword pills and HTTPS source links rather than year-wise paper dumps.
+- **Outcomes:**
+  - Organized 10 broad research domains across 39 sub-topic pages (AI & Foundations, Edge & Hardware, Mobility & Robotics, AI Engineering, AI Security & Safety, AI for Science, Open-Source ML Tools, Production Use Cases, Skills & Careers, and Startups & Frontier Bets).
+  - Built zero-dependency Node.js validation and freshness scripts (`scripts/validate.js`, `scripts/check_links.js`, `scripts/get_remote_time.js`) checking layout, tile format, timestamps, URLs, Table of Contents coverage, and optional live link/DOI verification.
+  - Added agent-friendly maintenance instructions (`AGENTS.md`) and runbooks under `workflows/` for updates, link/freshness audits, and adding/merging topics.
+  - Dual-licensed: MIT for software code and CC-BY-4.0 for research notes and syntheses.
+- **References:**
+  - [nishanth-rd/research](https://github.com/nishanth-rd/research)
+- **Portfolio note:** Strong candidate for an open-source / continuous research section on `portfolio.md` once ready.
