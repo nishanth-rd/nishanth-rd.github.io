@@ -44,3 +44,17 @@ Internal log of self-directed learning, personal projects, certifications, and g
 - **References:**
   - [nishanth-rd/research](https://github.com/nishanth-rd/research)
 - **Portfolio note:** Strong candidate for an open-source / continuous research section on `portfolio.md` once ready.
+
+## Knowledge Index Dashboard (`nishanth-rd/home`)
+
+- **Type:** `personal`
+- **Logged:** 2026-12
+- **Area:** Knowledge Engineering | Learning Systems | Web Development
+- **Status:** `draft`
+- **Summary:** Built a minimal, self-contained single-page HTML dashboard (`nishanth-rd/home`) for centralized tracking of learning and research repositories, styled with a dark earth-and-sage palette and Inter typography.
+- **Outcomes:**
+  - Provides one entry point linking directly to public research indexes (`nishanth-rd/research` and `nishanth-rd/mgmt-tech-research`) alongside private ML engineering reference repositories (model development, model deployment, and model compression).
+  - Packaged with a lightweight `nginx:alpine` `Dockerfile`, local preview helper (`run.sh`), and a GitHub Pages deployment workflow (`.github/workflows/deploy.yml`).
+- **References:**
+  - [nishanth-rd/home](https://github.com/nishanth-rd/home)
+- **Portfolio note:** Candidate to pair with `nishanth-rd/research` as part of a continuous learning / knowledge systems highlight.
