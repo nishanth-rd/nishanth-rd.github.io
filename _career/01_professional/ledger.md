@@ -17,17 +17,58 @@ Internal log of professional milestones, work outcomes, research, and career pro
 
 - **Type:** `professional`
 - **Logged:** 2022-07 to present (Bengaluru, India)
-- **Area:** Computer Vision | VLMs | Edge AI | Research
+- **Area:** Computer Vision | VLMs | Edge AI | Backend Engineering | Research
 - **Status:** `draft`
-- **Summary:** Researches, benchmarks, and deploys product-integrated computer vision, multi-modal, and data engineering pipelines across heterogeneous edge platforms and vehicle telematics systems.
-  - **Zero-shot driver behavior detection:** Built an end-to-end safety framework combining open-source VLMs and LLMs to evaluate accelerometer-triggered anomaly events without localized domain fine-tuning, extracting semantic embeddings from pretrained vision encoders to reduce training and annotation overhead.
-  - **Uncertainty & drift scoring:** Formulated a confidence-scoring method for VLM/LLM inference under open-world data drift to isolate predictive uncertainty at the edge and guard downstream systems against hallucinations.
-  - **Camera fault & obstruction detection:** Designed an edge inference service using VLMs and CSM to detect auxiliary camera lens obstructions and faults with sub-category labels, improving dirt-on-lens classification.
-  - **Video de-identification optimization:** Customized the GStreamer layer on NVIDIA GPUs and applied quantization, pruning, and profiling to accelerate license plate masking and de-identification pipelines.
-  - **Cabin passenger counting:** Developed lighting-resilient deep learning models for interior vehicle cabin video across LatAm and Africa transit environments; adapted learned embeddings for downstream safety and operations tasks (hijacking detection, transit volume modeling, productivity tracking).
-  - **Bad turn detection:** Handled lateral G-force-based modeling to flag high-speed turns in long trailer vehicles for driver coaching and rollover/collision risk reduction.
+- **Summary:** Researches, benchmarks, and deploys product-integrated computer vision, multi-modal, backend orchestration, and data engineering pipelines across heterogeneous edge platforms and vehicle telematics systems.
 - **Outcomes:** Internal/employer-specific metrics, deployment counts, growth rates, and cost-savings figures were intentionally omitted from this public-repo ledger. Confirm explicitly before adding any quantitative metrics.
 - **Portfolio note:** Candidate material for Experience / Applied Research highlights after selecting approved public-safe phrasing.
+
+### Device Health Dashboard — Backend Service Development
+
+- **Logged:** 2026-Q3 to 2026-Q4
+- **Area:** Backend Engineering | Data Pipelines | Observability | Reliability
+- **Status:** `draft`
+- **Summary:** Developed and deployed the backend service application for a production video-safety dashcam health dashboard aimed at surfacing silent field failures (such as non-recording SD cards, degraded or misaligned camera views unsuitable for video analysis, and unnoticed sensor faults) and supporting automated remediation workflows (device reboot, reconfiguration, RMA, physical field support, and stakeholder notifications).
+  - **Scope & data flow:** Consumed boolean health-indicator signals built by another team, derived actionable insights, and surfaced summary statistics as Parquet files.
+  - **Architecture & orchestration:** Designed the backend application around S3, Redshift, OpenSearch, Redis, and DynamoDB connectors, with internal application state management and sequential stage-wise execution orchestration.
+- **Outcomes:** Enabled downstream dashboard workflows and cross-functional teams to accelerate remediation of field production devices and improve product reliability for fleet managers during incidents.
+- **Portfolio note:** Candidate material for Applied Research & Systems Case Studies (backend orchestration, observability, and fleet reliability) once approved for publication.
+
+### Zero-Shot Driver Behavior Detection
+
+- **Area:** VLMs | LLMs | Computer Vision | Research
+- **Status:** `draft`
+- **Summary:** Built an end-to-end safety framework combining open-source VLMs and LLMs to evaluate accelerometer-triggered anomaly events without localized domain fine-tuning, extracting semantic embeddings from pretrained vision encoders to reduce training and annotation overhead.
+
+### Uncertainty & Drift Scoring
+
+- **Area:** VLMs | LLMs | Reliability | Edge AI
+- **Status:** `draft`
+- **Summary:** Formulated a confidence-scoring method for VLM/LLM inference under open-world data drift to isolate predictive uncertainty at the edge and guard downstream systems against hallucinations.
+
+### Camera Fault & Obstruction Detection
+
+- **Area:** Computer Vision | VLMs | Edge AI | Observability
+- **Status:** `draft`
+- **Summary:** Designed an edge inference service using VLMs and CSM to detect auxiliary camera lens obstructions and faults with sub-category labels, improving dirt-on-lens classification.
+
+### Video De-Identification Optimization
+
+- **Area:** Model Optimization | GPU Pipelines | Edge AI
+- **Status:** `draft`
+- **Summary:** Customized the GStreamer layer on NVIDIA GPUs and applied quantization, pruning, and profiling to accelerate license plate masking and de-identification pipelines.
+
+### Cabin Passenger Counting
+
+- **Area:** Computer Vision | Representation Learning | Analytics
+- **Status:** `draft`
+- **Summary:** Developed lighting-resilient deep learning models for interior vehicle cabin video across LatAm and Africa transit environments; adapted learned embeddings for downstream safety and operations tasks (hijacking detection, transit volume modeling, productivity tracking).
+
+### Bad Turn Detection
+
+- **Area:** Sensor Analytics | Vehicle Dynamics | Safety
+- **Status:** `draft`
+- **Summary:** Handled lateral G-force-based modeling to flag high-speed turns in long trailer vehicles for driver coaching and rollover/collision risk reduction.
 
 ## RiRo Technologies — Senior Software Engineer
 
