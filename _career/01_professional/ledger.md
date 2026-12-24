@@ -77,7 +77,9 @@ Internal log of professional milestones, work outcomes, research, and career pro
 
 - **Area:** Sensor Analytics | Vehicle Dynamics | Safety
 - **Status:** `draft`
-- **Summary:** Handled lateral G-force-based modeling to flag high-speed turns in long trailer vehicles for driver coaching and rollover/collision risk reduction.
+- **Summary:** Formulated an initial sensor-based (lateral G-force) detection method to flag bad turns in long trailer trucks navigating tight spaces inside and outside cities, enabling driver coaching on turning behavior and rollover/collision risk reduction.
+  - **Core contributions:** Designed the initial sensor-based detection method and built the data pipeline to collect training data for detection modeling.
+- **Outcomes:** Enabled the team to establish and iteratively improve bad-turn detection based on the initial model design.
 
 ## RiRo Technologies — Senior Software Engineer
 
