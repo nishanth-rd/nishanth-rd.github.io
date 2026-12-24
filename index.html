@@ -1,0 +1,80 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nishanth Sivanandam — Portfolio</title>
+  <meta name="description" content="Machine Learning Research Scientist — Edge AI, Computer Vision &amp; Embedded Systems">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var theme = saved === "light" || saved === "dark" ? saved : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="./">nishanth-rd.github.io</a>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light theme">
+        <span id="theme-icon" aria-hidden="true"></span>
+        <span id="theme-label">Light</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="content">
+      {% capture portfolio_md %}{% include_relative portfolio.md %}{% endcapture %}
+      {{ portfolio_md | markdownify }}
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; {{ "now" | date: "%Y" }} Nishanth Sivanandam</span>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("theme-toggle");
+      var icon = document.getElementById("theme-icon");
+      var label = document.getElementById("theme-label");
+      var root = document.documentElement;
+
+      var sunSvg = '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>';
+      var moonSvg = '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path></svg>';
+
+      function updateButton(theme) {
+        var isDark = theme === "dark";
+        icon.innerHTML = isDark ? sunSvg : moonSvg;
+        label.textContent = isDark ? "Light" : "Dark";
+        btn.setAttribute("aria-label", isDark ? "Switch to light theme" : "Switch to dark theme");
+      }
+
+      updateButton(root.getAttribute("data-theme") || "dark");
+
+      btn.addEventListener("click", function () {
+        var current = root.getAttribute("data-theme") === "light" ? "light" : "dark";
+        var next = current === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        try {
+          localStorage.setItem("theme", next);
+        } catch (e) {}
+        updateButton(next);
+      });
+    })();
+  </script>
+</body>
+</html>
