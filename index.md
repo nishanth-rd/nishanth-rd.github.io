@@ -92,7 +92,3 @@ High-density Bluetooth Mesh deployments are vulnerable to routing anomalies and 
   Deepened foundations in Linux kernel architecture, device drivers, RTOS, and hardware–software co-design.
 - **B.Tech, Electronics & Communication Engineering** — Amrita University, Coimbatore (2009–2013) · First Class  
   Grounded the hardware, signals, and communications intuition carried through every stage since.
-
----
-
-*Built from verified public-safe notes in this repository. Quantitative employer-specific metrics are intentionally omitted.*
