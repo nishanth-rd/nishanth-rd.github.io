@@ -19,7 +19,12 @@ I sit at the boundary between applied ML research and production systems enginee
 
 ## Applied Research & Systems Case Studies
 
-A look at the problem statements, design trade-offs, and technical approaches across applied computer vision, multi-modal inference, and edge deployment at Lytx (2022–present).
+A look at the problem statements, design trade-offs, and technical approaches across applied computer vision, multi-modal inference, backend orchestration, and edge deployment at Lytx (2022–present).
+
+### Device Health Dashboard — Backend Service Development (Q3–Q4 2026)
+- **Problem:** Video-safety dashcam devices can fail or go offline silently—non-recording SD cards, degraded or misaligned camera views unsuitable for analysis, and unnoticed sensor faults—leaving fleet managers exposed during incidents.
+- **Approach:** Built and deployed the backend service application for a production device health dashboard. Consuming boolean health-indicator signals produced by another team, the service derives insights and surfaces summary statistics as Parquet files. Architected the backend around S3, Redshift, OpenSearch, Redis, and DynamoDB connectors with internal application state management and sequential stage-wise execution orchestration to feed automated remediation workflows (device reboot, reconfiguration, RMA, physical support, and stakeholder notifications).
+- **Takeaway:** Turning upstream boolean signals into reliable, stage-orchestrated fleet diagnostics helps cross-functional teams act on silent hardware failures before they affect safety coverage.
 
 ### Zero-Shot Driver Behavior Evaluation
 - **Problem:** Evaluating accelerometer-triggered anomaly events across varied fleets and regions traditionally depends on costly localized data collection and repeated domain fine-tuning.
@@ -79,7 +84,7 @@ High-density Bluetooth Mesh deployments are vulnerable to routing anomalies and 
 | Layer | Technologies & Methods |
 | :--- | :--- |
 | **ML Research & Modeling** | PyTorch, TensorFlow, Scikit-Learn, OpenCV, NumPy, Pandas, Vision-Language Models (VLMs), LLMs, semantic embeddings, uncertainty & drift scoring, sensor fusion, spatio-temporal analytics |
-| **Optimization & Data Pipelines** | Model quantization, pruning, profiling, GStreamer on NVIDIA GPUs, Python, SQL, video de-identification, edge inference services, failure analysis & benchmarking |
+| **Optimization, Backend & Data Pipelines** | Model quantization, pruning, profiling, GStreamer on NVIDIA GPUs, Python, SQL, Parquet, S3, Redshift, OpenSearch, Redis, DynamoDB, stage-wise orchestration, video de-identification, edge inference services, failure analysis & benchmarking |
 | **Embedded & Connectivity** | Embedded C/C++, Linux kernel character drivers, I2C, HAL design, Contiki OS, TUN/TAP bridging, STM32L0, Raspberry Pi, Samsung Artik, Intel Galileo, TI CC2538, LoRaWAN, WiSUN, IEEE 802.15.4, Zigbee, OpenThread, LWM2M |
 
 ---
