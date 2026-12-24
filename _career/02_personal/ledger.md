@@ -58,3 +58,18 @@ Internal log of self-directed learning, personal projects, certifications, and g
 - **References:**
   - [nishanth-rd/home](https://github.com/nishanth-rd/home)
 - **Portfolio note:** Candidate to pair with `nishanth-rd/research` as part of a continuous learning / knowledge systems highlight.
+
+## Sherlock — Red Rotary Phone (IoTBLR Hobby Collaboration)
+
+- **Type:** `personal`
+- **Logged:** 2026-12 (project activity: 2015-09)
+- **Area:** IoT | Embedded Systems | Hobby Project
+- **Status:** `draft`
+- **Summary:** Hobby project and collaboration with the IoTBLR team building a Raspberry Pi-based Red Rotary Phone application (`Sherlock-RaspberryPi`) in Node.js, combining physical hardware interaction, Bluetooth beacons, audio playback, and cloud integration.
+- **Outcomes:**
+  - Collaborated on the `IoTBLR/Sherlock` repository (forked at `snishanth512/Sherlock`).
+  - Integrated Raspberry Pi GPIO (`rpi-gpio`), Bluetooth Low Energy beacon scanning (`bleacon`), audio playback (`omx-manager`), and Cloudant (`cloudant`), along with setup/startup scripts for Raspbian.
+- **References:**
+  - [snishanth512/Sherlock](https://github.com/snishanth512/Sherlock)
+  - [IoTBLR/Sherlock](https://github.com/IoTBLR/Sherlock)
+- **Portfolio note:** Optional early-career / hobby IoT mention showing hands-on embedded prototyping outside formal work.
