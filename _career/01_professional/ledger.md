@@ -68,7 +68,10 @@ Internal log of professional milestones, work outcomes, research, and career pro
 
 - **Area:** Computer Vision | Representation Learning | Analytics
 - **Status:** `draft`
-- **Summary:** Developed lighting-resilient deep learning models for interior vehicle cabin video across LatAm and Africa transit environments; adapted learned embeddings for downstream safety and operations tasks (hijacking detection, transit volume modeling, productivity tracking).
+- **Summary:** Developed an in-cabin person detection system for commercial vehicle interior video (across LatAm and Africa transit environments) to detect fare theft and unauthorized/illegal vehicle use by matching detected passenger counts against the fleet manager's configured count during official trips.
+  - **Core contributions:** Model identification and system design, iterative model training on cross-domain datasets, failure root-cause analysis, and continuous model improvement.
+  - **Key challenges:** Nighttime detection and multi-row passenger vehicles, with occlusion and partial-visibility association remaining difficult even after adding more training data.
+- **Outcomes:** Enabled on 5K+ vehicles, growing by an average of 500 vehicles per month. Extended to additional use cases such as minimum vehicle occupancy.
 
 ### Bad Turn Detection
 
