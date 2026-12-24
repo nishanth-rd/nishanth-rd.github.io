@@ -59,9 +59,10 @@ Internal log of professional milestones, work outcomes, research, and career pro
 
 ### Video De-Identification Optimization
 
-- **Area:** Model Optimization | GPU Pipelines | Edge AI
+- **Area:** Model Optimization | GPU Pipelines | Cloud
 - **Status:** `draft`
-- **Summary:** Customized the GStreamer layer on NVIDIA GPUs and applied quantization, pruning, and profiling to accelerate license plate masking and de-identification pipelines.
+- **Summary:** Optimized cloud-server NVIDIA GPU video de-identification pipelines (blurring person faces and license plates) using custom GStreamer workflows. Focused on reducing latency, root-causing memory leaks in Python-GStreamer plugins, optimizing pipeline elements, and selecting appropriate encoder/decoder plugins for the decode → frame-level inference → blur/write-back loop. Recompiled OpenCV packages to support custom GStreamer functions. Experimented with model pruning and floating-point (FP) precision reduction with minimal accuracy drop.
+- **Outcomes:** Increased pipeline throughput from 5 FPS to 15 FPS through GStreamer element workflow optimization and NVIDIA TensorRT FP16 (`nvidia-tensor-rt-fp16`) conversion, with a minor and acceptable accuracy drop. Resolved the memory leak by identifying the compatible library version through experimentation.
 
 ### Cabin Passenger Counting
 
