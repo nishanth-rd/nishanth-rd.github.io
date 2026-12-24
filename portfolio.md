@@ -19,11 +19,11 @@ I sit at the boundary between applied ML research and production systems enginee
 
 ## Applied Research & Systems Case Studies
 
-A look at the problem statements, design trade-offs, and technical approaches across applied computer vision, multi-modal inference, backend orchestration, and edge deployment at Lytx (2022–present).
+A look at the problem statements, design trade-offs, and technical approaches from my recent work across applied computer vision, multi-modal inference, backend orchestration, and edge deployment at Lytx.
 
-### Device Health Dashboard — Backend Service Development (Q3–Q4 2026)
+### Device Health Dashboard — Backend Service Development
 - **Problem:** Video-safety dashcam devices can fail or go offline silently—non-recording SD cards, degraded or misaligned camera views unsuitable for analysis, and unnoticed sensor faults—leaving fleet managers exposed during incidents.
-- **Approach:** Built and deployed the backend service application for a production device health dashboard. Consuming boolean health-indicator signals produced by another team, the service derives insights and surfaces summary statistics as Parquet files. Architected the backend around S3, Redshift, OpenSearch, Redis, and DynamoDB connectors with internal application state management and sequential stage-wise execution orchestration to feed automated remediation workflows (device reboot, reconfiguration, RMA, physical support, and stakeholder notifications).
+- **Approach:** Recently built and deployed the backend service application for a production device health dashboard. Consuming boolean health-indicator signals produced by another team, the service derives insights and surfaces summary statistics as Parquet files. Architected the backend around S3, Redshift, OpenSearch, Redis, and DynamoDB connectors with internal application state management and sequential stage-wise execution orchestration to feed automated remediation workflows (device reboot, reconfiguration, RMA, physical support, and stakeholder notifications). Applied spec-driven development and leveraged Claude Code to accelerate delivery of the backend service.
 - **Takeaway:** Turning upstream boolean signals into reliable, stage-orchestrated fleet diagnostics helps cross-functional teams act on silent hardware failures before they affect safety coverage.
 
 ### Zero-Shot Driver Behavior Evaluation
@@ -62,8 +62,8 @@ A look at the problem statements, design trade-offs, and technical approaches ac
 
 Before focusing on machine learning research, I spent six years building embedded software, Linux drivers, and IoT networking stacks. That background shapes how I design ML systems today.
 
-- **Low-power telemetry & field-to-cloud links (RiRo Technologies, 2018–2020):** Wrote Embedded C/C++ firmware for STM32L0 microcontrollers alongside Raspberry Pi gateway software for industrial monitoring networks. Ported open-source LoRaWAN stacks to custom hardware and implemented a custom LoRa packet encoder/decoder bridging field devices to LoRa Cloud Server ingestion and dashboard streaming.
-- **Industrial IoT gateways & kernel engineering (Altiux Innovation, 2014–2018):** Built modular Linux Hardware Abstraction Layers (HALs) supporting WiSUN, IEEE 802.15.4 RF, and Zigbee across Samsung Artik, Intel Galileo, and TI CC2538 platforms. Authored custom Linux kernel character drivers for low-level I2C communication with companion user-space utilities, ported WiSUN stacks to Raspberry Pi for Smart Agriculture data collection, architected Contiki OS smart street lighting applications with TUN/TAP user-space bridging, and integrated OpenThread, LWM2M, and LoRa abstraction layers across cross-compilation toolchains.
+- **Low-power telemetry & field-to-cloud links (RiRo Technologies):** Wrote Embedded C/C++ firmware for STM32L0 microcontrollers alongside Raspberry Pi gateway software for industrial monitoring networks. Ported open-source LoRaWAN stacks to custom hardware and implemented a custom LoRa packet encoder/decoder bridging field devices to LoRa Cloud Server ingestion and dashboard streaming.
+- **Industrial IoT gateways & kernel engineering (Altiux Innovation):** Built modular Linux Hardware Abstraction Layers (HALs) supporting WiSUN, IEEE 802.15.4 RF, and Zigbee across Samsung Artik, Intel Galileo, and TI CC2538 platforms. Authored custom Linux kernel character drivers for low-level I2C communication with companion user-space utilities, ported WiSUN stacks to Raspberry Pi for Smart Agriculture data collection, architected Contiki OS smart street lighting applications with TUN/TAP user-space bridging, and integrated OpenThread, LWM2M, and LoRa abstraction layers across cross-compilation toolchains.
 
 **Why it matters for ML:** Working directly with interrupts, memory-constrained microcontrollers, custom drivers, and cross-compilers builds an instinct for resource boundaries, hardware interfaces, and fault tolerance—the exact skills needed when deploying vision and multi-modal models outside ideal cloud environments.
 
@@ -91,9 +91,9 @@ High-density Bluetooth Mesh deployments are vulnerable to routing anomalies and 
 
 ## Academic Foundation
 
-- **M.Tech, Industrial Intelligent Systems** — Amrita University, Coimbatore (2020–2022) · Gold Medalist  
+- **M.Tech, Industrial Intelligent Systems** — Amrita University, Coimbatore · Gold Medalist  
   Formalized the transition from embedded engineering into machine learning, robotics, and IoT systems research.
-- **PG Diploma, Embedded System Design** — Center for Development of Advanced Computing (CDAC), Bangalore (2014)  
+- **PG Diploma, Embedded System Design** — Center for Development of Advanced Computing (CDAC), Bangalore  
   Deepened foundations in Linux kernel architecture, device drivers, RTOS, and hardware–software co-design.
-- **B.Tech, Electronics & Communication Engineering** — Amrita University, Coimbatore (2009–2013) · First Class  
+- **B.Tech, Electronics & Communication Engineering** — Amrita University, Coimbatore · First Class  
   Grounded the hardware, signals, and communications intuition carried through every stage since.
