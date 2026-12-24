@@ -32,26 +32,30 @@ Internal log of professional milestones, work outcomes, research, and career pro
   - **Scope & data flow:** Consumed boolean health-indicator signals built by another team, derived actionable insights, and surfaced summary statistics as Parquet files.
   - **Architecture & orchestration:** Designed the backend application around S3, Redshift, OpenSearch, Redis, and DynamoDB connectors, with internal application state management and sequential stage-wise execution orchestration.
   - **Development workflow:** Applied spec-driven development and used Claude Code to accelerate delivery of this backend service. Optimized the workflow by tuning goals/objectives, logically splitting features into bundles, and iterating on open items during spec building using OpenSpec. Feature development from ideation to delivery took under 4 days, including automated and manual feature validations.
-- **Outcomes:** Enabled downstream dashboard workflows and cross-functional teams to accelerate remediation of field production devices and improve product reliability for fleet managers during incidents.
+- **Outcomes:** Enabled cross-functional teams to monitor device health across the entire fleet (5K companies and 1M devices) in one place, track past `n`-month increasing/decreasing trends, and accelerate remediation of field production devices. Helped notify fleet managers at the right time about device downtime across vehicle groups so they could manage issues efficiently without losing subscribed service features.
 - **Portfolio note:** Candidate material for Applied Research & Systems Case Studies (backend orchestration, observability, and fleet reliability) once approved for publication.
 
 ### Zero-Shot Driver Behavior Detection
 
 - **Area:** VLMs | LLMs | Computer Vision | Research
 - **Status:** `draft`
-- **Summary:** Built an end-to-end safety framework combining open-source VLMs and LLMs to evaluate accelerometer-triggered anomaly events without localized domain fine-tuning, extracting semantic embeddings from pretrained vision encoders to reduce training and annotation overhead.
+- **Summary:** Developed an end-to-end system (MP4 video input → VLM inference → algorithm-based post-processing) to detect an in-cabin driver behavior across varied scenarios (day/night lighting, different vehicle cabin types) without retraining the open-source VLM, aiming to automate manual human labeling for accelerometer-triggered events. Benchmarked overall system accuracy on a labelled in-house dataset. Suppressed false positives from open-source VLM hallucinated results and iteratively fine-tuned the system for high precision using chain-of-thought prompting and evidence-based rule chains.
+  - **Core contributions:** Pre- and post-processing algorithm tuning, VLM behavior analysis, and inference-parameter fine-tuning.
+- **Outcomes:** Improved system accuracy from 20% to 70%+ on the evaluated dataset through iterative system-level tuning.
 
 ### Uncertainty & Drift Scoring
 
 - **Area:** VLMs | LLMs | Reliability | Edge AI
 - **Status:** `draft`
-- **Summary:** Formulated a confidence-scoring method for VLM/LLM inference under open-world data drift to isolate predictive uncertainty at the edge and guard downstream systems against hallucinations.
+- **Summary:** Built a lightweight post-processing classifier over open-source VLM output token confidence scores to classify driver behavior without retraining the VLM. Leveraged the selected VLM's high-confidence summary text predictions to deliver a high-precision system despite limited open-source VLM accuracy on unseen data.
 
 ### Camera Fault & Obstruction Detection
 
-- **Area:** Computer Vision | VLMs | Edge AI | Observability
+- **Area:** Computer Vision | VLMs | Cloud | Observability
 - **Status:** `draft`
-- **Summary:** Designed an edge inference service using VLMs and CSM to detect auxiliary camera lens obstructions and faults with sub-category labels, improving dirt-on-lens classification.
+- **Summary:** Combined OpenCV and VLM-based issue-detection methods (along with CSM for sub-category labels such as dirt-on-lens classification) to detect auxiliary vehicle camera faults caused by weather, dust, water droplets, internal processor/heating issues, and mount/alignment problems. Triggered checks at regular monthly intervals to catch issues early for quick remediation and continuous risk detection for the vehicle, driver, and surrounding vehicles. Iteratively benchmarked and improved detection across obstruction, color distortion, banding issues, and menu-screen faults.
+  - **Core contributions:** Designed and developed the detection system; iteratively collected data, benchmarked, and improved system performance.
+- **Outcomes:** Achieved 90+ precision in detecting camera issues. Deployed on cloud with monthly interval checks enabled for long trailer truck vehicles.
 
 ### Video De-Identification Optimization
 
