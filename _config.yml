@@ -2,3 +2,4 @@ exclude:
   - _career
   - .agents
   - AGENTS.md
+  - cv.md
